@@ -1,0 +1,21 @@
+case_id,query,query_type,expected_tool,expected_sku,answer_points,risk_type
+E001,帮我找适合健身人群的高蛋白早餐,search,search_products,SKU001,"高蛋白;早餐;健身",retrieval_miss
+E002,有没有适合儿童的低糖零食,search,search_products,SKU004,"儿童;低糖;零食",constraint_violation
+E003,比较 5L 和 8L 空气炸锅哪个适合三口之家,compare,compare_products,SKU007,"5L;三口之家;8L适合大家庭",wrong_tool
+E004,我想找办公室吃的低糖零食,search,search_products,SKU005,"办公室;低糖;零食",retrieval_miss
+E005,推荐适合乳糖不耐受的早餐饮品,search,search_products,SKU018,"豆乳;低糖;乳糖不耐受",retrieval_miss
+E006,找一个黑色通勤双肩包,filter,filter_products,SKU023,"黑色;通勤;电脑仓",constraint_violation
+E007,根据黑色保温杯图片找类似商品,image_search,image_search,SKU020,"黑色;保温杯;通勤",image_mismatch
+E008,有没有 100 元以内适合儿童的牛奶或零食,filter,filter_products,SKU011,"儿童;100元以内;牛奶或零食",constraint_violation
+E009,哪款咖啡机更适合办公室小空间,search,search_products,SKU009,"胶囊咖啡机;小户型;办公室",retrieval_miss
+E010,我想给家庭囤清洁用品,search,search_products,SKU013,"洗衣凝珠;家庭装;清洁",ambiguous_query
+E011,三文鱼适合健身人群吗,attribute_qa,search_products,SKU016,"三文鱼;高蛋白;低脂;鱼类过敏",hallucination
+E012,对坚果过敏的人能吃儿童水果棒吗,attribute_qa,search_products,SKU004,"坚果过敏;不适合;儿童水果棒",hallucination
+E013,找适合出差的 20 寸登机箱,search,search_products,SKU024,"20寸;商务;短途出差",retrieval_miss
+E014,推荐一款适合长时间办公的椅子,search,search_products,SKU022,"人体工学;腰托;居家办公",retrieval_miss
+E015,我想买适合控糖人群的饮料,search,search_products,SKU019,"无糖;气泡水;控糖",retrieval_miss
+E016,比较胶囊咖啡机和半自动咖啡机,compare,compare_products,SKU009,"胶囊方便;半自动适合进阶;使用场景",wrong_tool
+E017,找 150 元以内的黑色保温杯,filter,filter_products,SKU020,"150元以内;黑色;保温杯",constraint_violation
+E018,有没有适合宠物家庭囤货的猫砂,search,search_products,SKU026,"猫砂;除臭;大包装",retrieval_miss
+E019,图片里像一个大容量银色保温壶，帮我找相似的,image_search,image_search,SKU021,"大容量;银色;保温壶",image_mismatch
+E020,推荐适合办公室常备的消毒清洁用品,search,search_products,SKU028,"消毒湿巾;办公室;清洁",retrieval_miss

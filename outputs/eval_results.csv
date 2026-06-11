@@ -1,0 +1,21 @@
+﻿case_id,query,query_type,expected_tool,actual_tool,expected_sku,retrieved_skus,hit_expected_sku,tool_correct,factuality_score,badcase_reason,risk_type
+E001,帮我找适合健身人群的高蛋白早餐,search,search_products,search_products,SKU001,SKU001|SKU003|SKU002|SKU015|SKU030,True,True,1.0,pass,retrieval_miss
+E002,有没有适合儿童的低糖零食,search,search_products,search_products,SKU004,SKU004|SKU006|SKU011|SKU003,True,True,1.0,pass,constraint_violation
+E003,比较 5L 和 8L 空气炸锅哪个适合三口之家,compare,compare_products,compare_products,SKU007,SKU007|SKU008,True,True,1.0,pass,wrong_tool
+E004,我想找办公室吃的低糖零食,search,search_products,search_products,SKU005,SKU005|SKU022|SKU028|SKU020|SKU004,True,True,1.0,pass,retrieval_miss
+E005,推荐适合乳糖不耐受的早餐饮品,search,search_products,search_products,SKU018,SKU018|SKU003|SKU012|SKU006|SKU024,True,True,1.0,pass,retrieval_miss
+E006,找一个黑色通勤双肩包,filter,filter_products,filter_products,SKU023,SKU023|SKU020|SKU022|SKU008|SKU007,True,True,1.0,pass,constraint_violation
+E007,根据黑色保温杯图片找类似商品,image_search,image_search,image_search,SKU020,SKU020|SKU003|SKU023|SKU021|SKU015,True,True,1.0,pass,image_mismatch
+E008,有没有 100 元以内适合儿童的牛奶或零食,filter,filter_products,filter_products,SKU011,SKU011|SKU006|SKU004|SKU003,True,True,1.0,pass,constraint_violation
+E009,哪款咖啡机更适合办公室小空间,search,search_products,search_products,SKU009,SKU009|SKU005|SKU028|SKU010|SKU020,True,True,1.0,pass,retrieval_miss
+E010,我想给家庭囤清洁用品,search,search_products,search_products,SKU013,SKU012|SKU014|SKU027|SKU013|SKU025,True,True,1.0,pass,ambiguous_query
+E011,三文鱼适合健身人群吗,attribute_qa,search_products,search_products,SKU016,SKU016|SKU001|SKU002|SKU030|SKU005,True,True,1.0,pass,hallucination
+E012,对坚果过敏的人能吃儿童水果棒吗,attribute_qa,search_products,search_products,SKU004,SKU004|SKU006|SKU011|SKU003,True,True,1.0,pass,hallucination
+E013,找适合出差的 20 寸登机箱,search,search_products,search_products,SKU024,SKU024|SKU012|SKU019|SKU006|SKU021,True,True,1.0,pass,retrieval_miss
+E014,推荐一款适合长时间办公的椅子,search,search_products,search_products,SKU022,SKU022|SKU005|SKU019|SKU012|SKU028,True,True,1.0,pass,retrieval_miss
+E015,我想买适合控糖人群的饮料,search,search_products,search_products,SKU019,SKU019|SKU005|SKU003|SKU015|SKU018,True,True,1.0,pass,retrieval_miss
+E016,比较胶囊咖啡机和半自动咖啡机,compare,compare_products,compare_products,SKU009,SKU010|SKU009,True,True,1.0,pass,wrong_tool
+E017,找 150 元以内的黑色保温杯,filter,filter_products,filter_products,SKU020,SKU020,True,True,1.0,pass,constraint_violation
+E018,有没有适合宠物家庭囤货的猫砂,search,search_products,search_products,SKU026,SKU025|SKU026|SKU027|SKU011|SKU015,True,True,1.0,pass,retrieval_miss
+E019,图片里像一个大容量银色保温壶，帮我找相似的,image_search,image_search,image_search,SKU021,SKU021|SKU020|SKU008|SKU011|SKU029,True,True,1.0,pass,image_mismatch
+E020,推荐适合办公室常备的消毒清洁用品,search,search_products,search_products,SKU028,SKU028|SKU005|SKU009|SKU027|SKU020,True,True,1.0,pass,retrieval_miss
